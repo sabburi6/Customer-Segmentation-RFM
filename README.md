@@ -1,5 +1,7 @@
 # Customer Segmentation with RFM and Clustering
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sabburi6/Customer-Segmentation-RFM/blob/main/customer_segmentation.ipynb)
+
 Segmenting 4,320 customers of a UK online gift retailer into actionable groups using
 RFM features and three clustering methods (K-Means, Gaussian Mixture Model, DBSCAN).
 
