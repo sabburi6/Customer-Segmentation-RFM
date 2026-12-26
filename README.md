@@ -76,6 +76,8 @@ by GMM and DBSCAN. **K-Means was selected as the final model.**
 - Anonymous purchases (~25% of rows) were excluded
 - One year of data; seasonality may affect Recency
 - Possible extensions: return-rate feature, country analysis, a dashboard for the marketing team
+- Fully cancelled orders still count toward Recency/Frequency (no order status field in
+  the data); a robustness check showed 98% of customers keep the same segment without them
 
 ## How to run
 ```bash
