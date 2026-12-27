@@ -72,12 +72,32 @@ by GMM and DBSCAN. **K-Means was selected as the final model.**
   including some of the biggest spenders, so this list is worth a closer look for
   key-account attention.
 
+## Dashboard (Power BI)
+
+A three-page Power BI report built from the segmented customers
+(`dashboard/customer_segmentation_dashboard.pbix`):
+
+- **Summary:** KPIs, customer vs revenue share by segment, segment profiles and recommended actions
+- **Explore:** every customer plotted by recency and spend, segment mix by country, and at-risk customers
+- **Customer list:** drill-through list of the customers in any segment, with an at-risk filter
+
+![Summary page](dashboard/summary.png)
+![Explore page](dashboard/explore.png)
+![Customer list page](dashboard/customer_list.png)
+
+**Additional findings from the dashboard**
+- 267 Champions and Loyal Regulars haven't purchased in 90+ days; they spent £488K last year
+  (6% of revenue), making them the most valuable win-back target.
+- Germany and France have a higher share of Champions (~23%) than the UK (16%), but with only
+  181 customers this is a signal to test, not a firm conclusion.
+
+
 ## Limitations and next steps
 - Anonymous purchases (~25% of rows) were excluded
 - One year of data; seasonality may affect Recency
-- Possible extensions: return-rate feature, country analysis, a dashboard for the marketing team
 - Fully cancelled orders still count toward Recency/Frequency (no order status field in
   the data); a robustness check showed 98% of customers keep the same segment without them
+- Possible extensions: return-rate feature, a deeper country analysis with more data 
 
 ## How to run
 ```bash
@@ -85,6 +105,7 @@ pip install -r requirements.txt
 # download data.csv from Kaggle into this folder
 jupyter notebook customer_segmentation.ipynb
 ```
+To open the dashboard, open `dashboard/customer_segmentation_dashboard.pbix` in Power BI Desktop (free, Windows).
 
 ## Tools
-Python · pandas · NumPy · scikit-learn · Matplotlib
+Python · pandas · NumPy · scikit-learn · Matplotlib · Power BI · DAX
