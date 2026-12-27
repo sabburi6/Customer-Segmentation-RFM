@@ -81,9 +81,12 @@ A three-page Power BI report built from the segmented customers
 - **Explore:** every customer plotted by recency and spend, segment mix by country, and at-risk customers
 - **Customer list:** drill-through list of the customers in any segment, with an at-risk filter
 
-![Summary page](dashboard/summary.png)
-![Explore page](dashboard/explore.png)
-![Customer list page](dashboard/customer_list.png)
+![Summary page](dashboard/Summary.png)
+
+![Explore page](dashboard/Explore.png)
+
+![Customer list page](dashboard/Customer_list.png)
+
 
 **Additional findings from the dashboard**
 - 267 Champions and Loyal Regulars haven't purchased in 90+ days; they spent £488K last year
